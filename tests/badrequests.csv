@@ -1,0 +1,5 @@
+100,Fridge,Arctic,OkModel,2020,1500,2024-01-01 10:00,2,1
+101,OZN,Alien,Unknown,2050,9999,2024-01-01 10:05,5,0
+102,TV,Sony,BadInt,2021,2000,2024-01-01 10:10,TEXT_AICI,55;inch
+103,WashingMachine,Beko,MissingCols,2022
+104,Fridge,Arctic,LastOk,2021,1600,2024-01-01 10:20,2,0
